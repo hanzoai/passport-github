@@ -1,0 +1,8 @@
+# passport-github — the strategy's own mocha suite.
+#
+# The pinned mocha 1.21.5 exits 0 after printing NOTHING on any Node >= 12: the
+# suite does not run, the shell sees success, and the gate is a green over zero
+# tests. Bumped to mocha ^10 in the same commit; the 21 cases now actually run.
+test:
+  - name: mocha
+    run: npm i --no-audit --no-fund && npm test

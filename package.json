@@ -39,8 +39,8 @@
     "passport-oauth2": "1.x.x"
   },
   "devDependencies": {
-    "mocha": "1.x.x",
-    "chai": "1.x.x"
+    "chai": "1.x.x",
+    "mocha": "^10.8.2"
   },
   "engines": {
     "node": ">= 0.8.0"
